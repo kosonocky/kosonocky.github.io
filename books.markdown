@@ -8,6 +8,8 @@ Books I've read in reverse chronological order
 
 ## 2026
 {: .books-year}
+- A Time of Gifts <span style="color:gray">by Patrick Leigh Fermor</span>
+- The Adventures of Huckleberry Finn <span style="color:gray">by Mark Twain</span>
 - Works in Progress Magazine – Issue 26
 - Works in Progress Magazine – Issue 25
 - The Story of Civilization 3: Caesar and Christ <span style="color:gray">by Will Durant</span>
