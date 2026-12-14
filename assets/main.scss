@@ -417,18 +417,6 @@ body.design-type h1 { font-weight: 650; }
 body.design-type .timespan { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .02em; }
 body.design-type .pub-title { font-weight: 600; }
 
-/* Toggle 3: texture */
-body.design-texture::before {
-    content: '';
-    position: fixed;
-    z-index: -1;
-    inset: 0;
-    pointer-events: none;
-    background-image: radial-gradient(currentColor .55px, transparent .7px);
-    background-size: 9px 9px;
-    opacity: .1;
-}
-
 /* Toggle 4: hero treatment, still within the original centered column */
 body.design-hero #dhead { margin-top: 42px; padding: 32px 0 42px; }
 body.design-hero #dhead .row { align-items: end; }
@@ -456,15 +444,13 @@ body.design-timeline .desc { line-height: 1.55; }
 body.design-papers .pub {
     position: relative;
     border-left: 0;
-    padding: 16px 44px 16px 2px;
+    padding: 16px 10px 16px 2px;
     margin: 0;
     font-size: 13px;
     line-height: 1.5;
     transition: padding .25s var(--lab-ease), background .2s ease;
 }
-body.design-papers .pub::after { content: '↗'; position: absolute; right: 8px; top: 15px; font-size: 18px; transition: transform .2s ease; }
 body.design-papers .pub:hover { padding-left: 10px; background: rgba(100,100,100,.06); }
-body.design-papers .pub:hover::after { transform: translate(3px,-3px); }
 body.design-papers .pub-title { display: block; font-size: clamp(17px, 2.5vw, 22px); line-height: 1.2; text-decoration: none; margin-bottom: 7px; }
 body.design-papers .pub-authors { margin-top: 5px; font-size: 12px; }
 
@@ -585,17 +571,6 @@ body {
     background: #f7f5ef;
     color: #2d2f2d;
     font-family: 'Manrope', sans-serif;
-}
-
-body::before {
-    content: '';
-    position: fixed;
-    z-index: -1;
-    inset: 0;
-    pointer-events: none;
-    background-image: radial-gradient(currentColor .55px, transparent .7px);
-    background-size: 9px 9px;
-    opacity: .1;
 }
 
 .site-header {
