@@ -8,6 +8,7 @@ Books I've read in reverse chronological order
 
 ## 2026
 {: .books-year}
+- The Ocean at the End of the Lane <span style="color:gray">by Neil Gaiman</span>
 - The Lovecraft Compendium <span style="color:gray">by H. P. Lovecraft</span>
 - A Time of Gifts <span style="color:gray">by Patrick Leigh Fermor</span>
 - Adventures of Huckleberry Finn <span style="color:gray">by Mark Twain</span>
