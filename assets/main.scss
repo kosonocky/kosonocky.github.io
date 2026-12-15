@@ -5,6 +5,11 @@
 $content-width: 100%;
 @import "minima";
 
+// The one typeface for the whole site. This is the reader's own system
+// sans-serif (San Francisco on Apple, Segoe UI on Windows, Roboto on Android),
+// so no web font is downloaded. To try another face, change this line only.
+$font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
 /* Override minima's wrapper so .container can size itself properly */
 .wrapper {
     max-width: 100%;
@@ -433,7 +438,7 @@ body.design-spacing .pub { margin: 14px 0; }
 body.design-spacing .container > ul li { margin-bottom: 8px; }
 
 /* Toggle 6: timeline details */
-body.design-timeline .entry.row { grid-template-columns: 88px 76px minmax(0, 1fr); transition: transform .25s var(--lab-ease); }
+body.design-timeline .entry.row { grid-template-columns: 98px 76px minmax(0, 1fr); transition: transform .25s var(--lab-ease); }
 body.design-timeline .entry.row:hover { transform: translateX(5px); }
 body.design-timeline .ico { padding-left: 14px; }
 body.design-timeline .ico::before { width: 1px; }
@@ -476,9 +481,9 @@ body.design-paper a { color: #292a28; }
 body.design-paper .entry-dot { border-color: #f7f5ef; }
 
 /* Toggle 10: restrained typography, intentionally close to the original */
-body.design-quiet-type { font-family: 'Manrope', sans-serif; color: #2d2f2d; }
-body.design-quiet-type h1 { font-family: 'Manrope', sans-serif; font-weight: 600; letter-spacing: -.025em; }
-body.design-quiet-type h2 { font-family: 'Manrope', sans-serif; font-style: normal; letter-spacing: -.01em; }
+body.design-quiet-type { font-family: $font-sans; color: #2d2f2d; }
+body.design-quiet-type h1 { font-family: $font-sans; font-weight: 600; letter-spacing: -.025em; }
+body.design-quiet-type h2 { font-family: $font-sans; font-style: normal; letter-spacing: -.01em; }
 body.design-quiet-type .pub-title { font-weight: 600; letter-spacing: -.012em; }
 
 /* Toggle 11: compact editorial wayfinding */
@@ -552,8 +557,8 @@ body.design-muted-logos .entry:hover .ico img { filter: grayscale(0); opacity: 1
     margin: 9px 0 2px;
     color: #777;
     background: transparent;
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
+    font-family: $font-sans;
+    font-size: 11px;
     letter-spacing: .03em;
     cursor: pointer;
 }
@@ -570,7 +575,7 @@ body.design-pub-color .pub-title:hover { color: #1f477d; }
 body {
     background: #f7f5ef;
     color: #2d2f2d;
-    font-family: 'Manrope', sans-serif;
+    font-family: $font-sans;
 }
 
 .site-header {
@@ -603,18 +608,18 @@ body {
 .post-header { padding-top: 0; margin-bottom: 28px; }
 .post-title {
     color: #2d2f2d;
-    font-family: 'Manrope', sans-serif;
+    font-family: $font-sans;
     font-size: clamp(32px, 5vw, 46px);
     font-weight: 400;
     line-height: 1.08;
-    letter-spacing: -.035em;
+    letter-spacing: -.02em;
 }
 .post-content { color: #343735; font-size: 16px; line-height: 1.68; }
 .post-content h2,
 .post-content h3 {
     margin-top: 2.1em;
     color: #2d2f2d;
-    font-family: 'Manrope', sans-serif;
+    font-family: $font-sans;
     font-weight: 600;
     letter-spacing: -.02em;
 }
@@ -638,12 +643,12 @@ body.design-previews .container > ul + h1 { margin-top: 38px; }
 .post-content .books-year {
     margin: 38px 0 9px;
     color: #2d2f2d;
-    font-family: 'Manrope', sans-serif;
+    font-family: $font-sans;
     font-size: 26px;
     font-style: normal;
     font-weight: 400;
     line-height: 1;
-    letter-spacing: -.025em;
+    letter-spacing: -.015em;
 }
 .post-content .books-year:first-of-type { margin-top: 30px; }
 .post-content .books-year + ul {
