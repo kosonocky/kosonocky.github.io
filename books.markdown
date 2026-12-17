@@ -8,8 +8,11 @@ Books I've read in reverse chronological order
 
 ## 2026
 {: .books-year}
+- Euthyphro <span style="color:gray">by Plato</span>
 - The Ocean at the End of the Lane <span style="color:gray">by Neil Gaiman</span>
-- The Lovecraft Compendium <span style="color:gray">by H. P. Lovecraft</span>
+- The Haunter of the Dark <span style="color:gray">by H. P. Lovecraft</span>
+- The Whisperer in the Darkness <span style="color:gray">by H. P. Lovecraft</span>
+- The Dunwich Horror <span style="color:gray">by H. P. Lovecraft</span>
 - A Time of Gifts <span style="color:gray">by Patrick Leigh Fermor</span>
 - Adventures of Huckleberry Finn <span style="color:gray">by Mark Twain</span>
 - Works in Progress Magazine – Issue 26
@@ -44,6 +47,8 @@ Books I've read in reverse chronological order
 - Profiles of the Future <span style="color:gray">by Arthur C. Clarke</span>
 - The History of Sexuality Vol. 1 <span style="color:gray">by Michel Foucault</span>
 - Medieval Technology and Social Change <span style="color:gray">by Lynn White, Jr.</span>
+- The Call of Cthulhu <span style="color:gray">by H. P. Lovecraft</span>
+- Dagon <span style="color:gray">by H. P. Lovecraft</span>
 - The Art of Doing Science and Engineering <span style="color:gray">by Richard Hamming</span>
 - Skunk Works <span style="color:gray">by Ben Rich</span>
 - A Concise Introduction to Pure Mathematics <span style="color:gray">by Martin Liebeck</span>
@@ -100,6 +105,9 @@ Books I've read in reverse chronological order
 - Homage to Catalonia <span style="color:gray">by George Orwell</span>
 - The Bell Jar <span style="color:gray">by Sylvia Plath</span>
 - The Selfish Gene <span style="color:gray">by Richard Dawkins</span>
+- The Snows of Kilimanjaro <span style="color:gray">by Ernest Hemingway</span>
+- The Capital of the World <span style="color:gray">by Ernest Hemingway</span>
+- The Short Happy Life of Francis Macomber <span style="color:gray">by Ernest Hemingway</span>
 - The Double Helix <span style="color:gray">by James Watson</span>
 - The Science of Can and Can’t <span style="color:gray">by Chiara Marletto</span>
 - One Hundred Years of Solitude <span style="color:gray">by Gabriel Garcia Marquez</span>
