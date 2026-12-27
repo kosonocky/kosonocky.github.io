@@ -24,14 +24,14 @@ Books I've read in reverse chronological order
 - The Story of Civilization 2: The Life of Greece <span style="color:gray">by Will Durant</span>
 - The Time Machine <span style="color:gray">by H.G. Wells</span>
 - The Story of Civilization 1: Our Oriental Heritage <span style="color:gray">by Will Durant</span>
-- Tower of Babylon <span style="color:gray">by Ted Chiang</span>
-- Understand <span style="color:gray">by Ted Chiang</span>
-- Division by Zero <span style="color:gray">by Ted Chiang</span>
-- Story of Your Life <span style="color:gray">by Ted Chiang</span>
-- Seventy-Two Letters <span style="color:gray">by Ted Chiang</span>
-- The Evolution of Human Science <span style="color:gray">by Ted Chiang</span>
-- Hell is the Absence of God <span style="color:gray">by Ted Chiang</span>
 - Liking What You See: A Documentary <span style="color:gray">by Ted Chiang</span>
+- Hell is the Absence of God <span style="color:gray">by Ted Chiang</span>
+- The Evolution of Human Science <span style="color:gray">by Ted Chiang</span>
+- Seventy-Two Letters <span style="color:gray">by Ted Chiang</span>
+- Story of Your Life <span style="color:gray">by Ted Chiang</span>
+- Division by Zero <span style="color:gray">by Ted Chiang</span>
+- Understand <span style="color:gray">by Ted Chiang</span>
+- Tower of Babylon <span style="color:gray">by Ted Chiang</span>
 
 ## 2025
 {: .books-year}
@@ -79,15 +79,15 @@ Books I've read in reverse chronological order
 - The Name of the Wind (quit early) <span style="color:gray">by Patrick Rothfuss</span>
 - The Crystal Frontier (quit early) <span style="color:gray">by Carlos Fuentes</span>
 - The Myth of Sisyphus <span style="color:gray">by Albert Camus</span>
-- The Merchant and the Alchemist's Gate <span style="color:gray">by Ted Chiang</span>
-- Exhalation <span style="color:gray">by Ted Chiang</span>
-- What's Expected of Us <span style="color:gray">by Ted Chiang</span>
-- The Lifecycle of Software Objects <span style="color:gray">by Ted Chiang</span>
-- Dacey's Patent Automatic Nanny <span style="color:gray">by Ted Chiang</span>
-- The Truth of Fact, the Truth of Feeling <span style="color:gray">by Ted Chiang</span>
-- The Great Silence <span style="color:gray">by Ted Chiang</span>
-- Omphalos <span style="color:gray">by Ted Chiang</span>
 - Anxiety is the Dizziness of Freedom <span style="color:gray">by Ted Chiang</span>
+- Omphalos <span style="color:gray">by Ted Chiang</span>
+- The Great Silence <span style="color:gray">by Ted Chiang</span>
+- The Truth of Fact, the Truth of Feeling <span style="color:gray">by Ted Chiang</span>
+- Dacey's Patent Automatic Nanny <span style="color:gray">by Ted Chiang</span>
+- The Lifecycle of Software Objects <span style="color:gray">by Ted Chiang</span>
+- What's Expected of Us <span style="color:gray">by Ted Chiang</span>
+- Exhalation <span style="color:gray">by Ted Chiang</span>
+- The Merchant and the Alchemist's Gate <span style="color:gray">by Ted Chiang</span>
 - As I Lay Dying <span style="color:gray">by William Faulkner</span>
 - Plagues and Peoples <span style="color:gray">by William H. McNeil</span>
 - The Organic Chemistry of Biological Pathways <span style="color:gray">by John McMurry</span>
